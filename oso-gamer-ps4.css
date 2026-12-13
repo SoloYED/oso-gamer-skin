@@ -1,76 +1,40 @@
 /* SOLO YED — Oso Gamer DualShock 4 (PS4)
-   Select the PlayStation 4 / DualShock 4 skin in Gamepad Viewer,
-   then paste this file's public URL into Edit CSS URL. */
+   Based on Gamepad Viewer's actual DualShock 4 selectors.
+   In Gamepad Viewer choose: PlayStation 4 (White), then use this as Edit CSS URL. */
 
-.edit .ds4 {
-  position: relative !important;
-  filter: drop-shadow(0 8px 12px rgba(42, 25, 15, .28));
+/* Recolor the complete PS4 shell to warm caramel / cocoa */
+.controller.ds4.white {
+  filter: sepia(.62) saturate(1.45) hue-rotate(345deg) brightness(1.02)
+          drop-shadow(0 7px 10px rgba(45, 27, 17, .30)) !important;
 }
 
-/* Bear face centered over the DualShock 4 touchpad area */
-.edit .ds4::after {
-  content: "";
-  position: absolute;
-  z-index: 2;
-  pointer-events: none;
-  width: 20%;
-  height: 22%;
-  left: 50%;
-  top: 27%;
-  transform: translate(-50%, -50%);
-  opacity: .96;
-  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 190'%3E%3Cellipse cx='48' cy='45' rx='34' ry='34' fill='%2368452f'/%3E%3Cellipse cx='192' cy='45' rx='34' ry='34' fill='%2368452f'/%3E%3Cellipse cx='48' cy='45' rx='19' ry='19' fill='%23e8c7a2'/%3E%3Cellipse cx='192' cy='45' rx='19' ry='19' fill='%23e8c7a2'/%3E%3Cellipse cx='120' cy='100' rx='88' ry='78' fill='%23b98255' stroke='%2368452f' stroke-width='8'/%3E%3Cellipse cx='120' cy='125' rx='53' ry='37' fill='%23f3e4cc'/%3E%3Cellipse cx='88' cy='93' rx='8' ry='11' fill='%2339271f'/%3E%3Cellipse cx='152' cy='93' rx='8' ry='11' fill='%2339271f'/%3E%3Cellipse cx='120' cy='116' rx='13' ry='9' fill='%2339271f'/%3E%3Cpath d='M120 125 Q109 141 96 132 M120 125 Q131 141 144 132' fill='none' stroke='%2339271f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
-}
-
-/* PS4 face buttons: cream, cocoa outline, orange when pressed */
-.edit .ds4 .button {
-  border: 2px solid #68452f !important;
+/* Give the touchpad a visible cream bear face */
+.ds4.white .touchpad {
   background-color: #f3e4cc !important;
-  box-shadow: inset 0 2px 3px rgba(255,255,255,.7), 0 2px 3px rgba(45,27,17,.35) !important;
-}
-.edit .ds4 .button.pressed {
-  background-color: #e58b43 !important;
-  box-shadow: 0 0 12px rgba(229,139,67,.85) !important;
-}
-
-/* D-pad and analog sticks */
-.edit .ds4 .face,
-.edit .ds4 .arrows {
-  background-color: #68452f !important;
-  border-color: #39271f !important;
-}
-.edit .ds4 .face.pressed,
-.edit .ds4 .arrows.pressed {
-  background-color: #e58b43 !important;
-}
-.edit .ds4 .stick {
-  border: 3px solid #68452f !important;
-  background-color: #c99b6e !important;
-  box-shadow: inset 0 3px 5px rgba(255,255,255,.35), 0 2px 4px rgba(45,27,17,.4) !important;
-}
-.edit .ds4 .stick.pressed {
-  background-color: #e58b43 !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 190'%3E%3Cellipse cx='48' cy='45' rx='34' ry='34' fill='%2368452f'/%3E%3Cellipse cx='192' cy='45' rx='34' ry='34' fill='%2368452f'/%3E%3Cellipse cx='48' cy='45' rx='19' ry='19' fill='%23e8c7a2'/%3E%3Cellipse cx='192' cy='45' rx='19' ry='19' fill='%23e8c7a2'/%3E%3Cellipse cx='120' cy='100' rx='88' ry='78' fill='%23b98255' stroke='%2368452f' stroke-width='8'/%3E%3Cellipse cx='120' cy='125' rx='53' ry='37' fill='%23f3e4cc'/%3E%3Cellipse cx='88' cy='93' rx='8' ry='11' fill='%2339271f'/%3E%3Cellipse cx='152' cy='93' rx='8' ry='11' fill='%2339271f'/%3E%3Cellipse cx='120' cy='116' rx='13' ry='9' fill='%2339271f'/%3E%3Cpath d='M120 125 Q109 141 96 132 M120 125 Q131 141 144 132' fill='none' stroke='%2339271f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 48% 80% !important;
+  box-shadow: inset 0 0 0 2px #68452f, 0 0 8px rgba(229,139,67,.35) !important;
 }
 
-/* L1/R1 bumpers and L2/R2 triggers */
-.edit .ds4 .bumpers,
-.edit .ds4 .triggers,
-.edit .ds4 .bumper,
-.edit .ds4 .trigger {
-  background-color: #68452f !important;
-  border-color: #39271f !important;
-}
-.edit .ds4 .bumpers.pressed,
-.edit .ds4 .triggers.pressed,
-.edit .ds4 .bumper.pressed,
-.edit .ds4 .trigger.pressed {
-  background-color: #e58b43 !important;
-  opacity: 1 !important;
+/* Cocoa trim with orange active feedback on the PS4 buttons */
+.ds4.white .button,
+.ds4.white .face,
+.ds4.white .stick,
+.ds4.white .bumper,
+.ds4.white .trigger,
+.ds4.white .back,
+.ds4.white .start {
+  border-color: #68452f !important;
 }
 
-/* Touchpad and center controls */
-.edit .ds4 .touchpad,
-.edit .ds4 .back,
-.edit .ds4 .start {
-  border-color: #c99b6e !important;
+.ds4.white .button.pressed,
+.ds4.white .face.pressed,
+.ds4.white .stick.pressed,
+.ds4.white .bumper.pressed,
+.ds4.white .trigger.pressed,
+.ds4.white .touchpad.pressed {
+  filter: sepia(.2) saturate(2) hue-rotate(335deg) brightness(1.12) !important;
+  box-shadow: 0 0 12px rgba(229,139,67,.9) !important;
 }
