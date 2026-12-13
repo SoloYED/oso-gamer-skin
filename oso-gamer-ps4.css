@@ -1,33 +1,58 @@
-/* SOLO YED — DualShock 4 / PS4 skin for the ORIGINAL gamepadviewer.com */
+/* SOLO YED — DARK BEAR GAMING / DualShock 4 PS4 skin */
 .controller.ds4.white,
 .controller.ds4.black,
 .controller.ds4 {
-  filter: sepia(1) saturate(1.75) hue-rotate(345deg) contrast(1.04) brightness(1.02) !important;
+  filter: grayscale(.18) sepia(.72) saturate(1.15) hue-rotate(345deg) brightness(.68) contrast(1.22) !important;
 }
 
-/* Cream/caramel touchpad with the bear face */
+/* Dark espresso touchpad with a detailed gamer-bear emblem */
 .controller.ds4 .touchpad {
-  background-color: #f3e4cc !important;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 190'%3E%3Cellipse cx='48' cy='45' rx='34' ry='34' fill='%2368452f'/%3E%3Cellipse cx='192' cy='45' rx='34' ry='34' fill='%2368452f'/%3E%3Cellipse cx='48' cy='45' rx='19' ry='19' fill='%23e8c7a2'/%3E%3Cellipse cx='192' cy='45' rx='19' ry='19' fill='%23e8c7a2'/%3E%3Cellipse cx='120' cy='100' rx='88' ry='78' fill='%23b98255' stroke='%2368452f' stroke-width='8'/%3E%3Cellipse cx='120' cy='125' rx='53' ry='37' fill='%23f3e4cc'/%3E%3Cellipse cx='88' cy='93' rx='8' ry='11' fill='%2339271f'/%3E%3Cellipse cx='152' cy='93' rx='8' ry='11' fill='%2339271f'/%3E%3Cellipse cx='120' cy='116' rx='13' ry='9' fill='%2339271f'/%3E%3Cpath d='M120 125 Q109 141 96 132 M120 125 Q131 141 144 132' fill='none' stroke='%2339271f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+  background-color: #211914 !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Cdefs%3E%3CradialGradient id='fur' cx='48%25' cy='35%25' r='70%25'%3E%3Cstop stop-color='%23a66b3f'/%3E%3Cstop offset='1' stop-color='%23452b20'/%3E%3C/radialGradient%3E%3ClinearGradient id='metal' x2='0' y2='1'%3E%3Cstop stop-color='%23e0a15d'/%3E%3Cstop offset='1' stop-color='%237b482b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M45 88 Q25 38 70 24 Q102 15 119 55 M275 88 Q295 38 250 24 Q218 15 201 55' fill='none' stroke='%23d18b4e' stroke-width='13' stroke-linecap='round'/%3E%3Cellipse cx='91' cy='65' rx='30' ry='34' fill='%23512f22' stroke='%23c1844c' stroke-width='7'/%3E%3Cellipse cx='229' cy='65' rx='30' ry='34' fill='%23512f22' stroke='%23c1844c' stroke-width='7'/%3E%3Cellipse cx='91' cy='65' rx='15' ry='18' fill='%23bd8a62'/%3E%3Cellipse cx='229' cy='65' rx='15' ry='18' fill='%23bd8a62'/%3E%3Cellipse cx='160' cy='112' rx='91' ry='87' fill='url(%23fur)' stroke='%23d18b4e' stroke-width='7'/%3E%3Cpath d='M83 76 Q160 13 237 76' fill='none' stroke='%23231a16' stroke-width='17' stroke-linecap='round'/%3E%3Cpath d='M72 80 Q54 116 77 143 M248 80 Q266 116 243 143' fill='none' stroke='%23d18b4e' stroke-width='15' stroke-linecap='round'/%3E%3Cellipse cx='126' cy='105' rx='8' ry='11' fill='%23150f0d'/%3E%3Cellipse cx='194' cy='105' rx='8' ry='11' fill='%23150f0d'/%3E%3Cellipse cx='160' cy='143' rx='51' ry='34' fill='%23d9b18a' stroke='%236b422d' stroke-width='4'/%3E%3Cellipse cx='160' cy='132' rx='13' ry='9' fill='%23150f0d'/%3E%3Cpath d='M160 142 Q148 158 136 149 M160 142 Q172 158 184 149' fill='none' stroke='%23301c15' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M205 160 Q237 169 230 190' fill='none' stroke='%23d18b4e' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='231' cy='192' r='5' fill='%23e6a45c'/%3E%3Cpath d='M34 183 L53 183 M43 174 L43 192 M267 183 L286 183 M277 174 L277 192' stroke='%23c98a4e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") !important;
   background-repeat: no-repeat !important;
   background-position: center !important;
-  background-size: 45% 78% !important;
-  border: 2px solid #68452f !important;
+  background-size: 58% 88% !important;
+  border: 2px solid #a66b3f !important;
+  box-shadow: inset 0 0 16px #080605, 0 0 9px rgba(193,126,69,.35) !important;
 }
 
-/* Cocoa button trim and orange active glow */
+/* Deep bronze trim and satin-black controls */
 .controller.ds4 .button,
 .controller.ds4 .face,
 .controller.ds4 .stick,
 .controller.ds4 .bumper,
 .controller.ds4 .trigger {
-  border-color: #68452f !important;
+  border-color: #9b633b !important;
+  box-shadow: inset 0 1px 3px rgba(255,210,160,.16), 0 2px 5px rgba(0,0,0,.65) !important;
 }
+
+.controller.ds4 .stick {
+  background: radial-gradient(circle at 35% 28%, #795038 0%, #30211a 58%, #100d0b 100%) !important;
+  border: 2px solid #b17a49 !important;
+}
+
+.controller.ds4 .button {
+  background: radial-gradient(circle at 35% 25%, #59402f 0%, #211813 72%) !important;
+  color: #e0b17d !important;
+}
+
+.controller.ds4 .dpad,
+.controller.ds4 .arrows {
+  filter: sepia(.65) brightness(.72) contrast(1.2) !important;
+}
+
 .controller.ds4 .button.pressed,
 .controller.ds4 .face.pressed,
 .controller.ds4 .stick.pressed,
 .controller.ds4 .bumper.pressed,
 .controller.ds4 .trigger.pressed {
-  background-color: #e58b43 !important;
-  box-shadow: 0 0 10px rgba(229,139,67,.9) !important;
+  background: radial-gradient(circle, #e6a45c 0%, #9b542d 75%) !important;
+  box-shadow: 0 0 13px rgba(224,145,73,.95), inset 0 0 5px #ffe0b5 !important;
+  filter: brightness(1.18) !important;
+}
+
+/* Keep the DS4 silhouette recognizable while giving it a dark finish */
+.controller.ds4 .triggers,
+.controller.ds4 .bumpers {
+  filter: sepia(.7) saturate(1.2) brightness(.72) !important;
 }
